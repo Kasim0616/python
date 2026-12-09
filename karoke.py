@@ -1,21 +1,25 @@
-def coffe_pick():
-    print("I am headed to the coffee shop! Who wants a latte?")
+def room_area(length,width):
+    area = length * width
+    return area
 
-def total_cost():
-    one_latte = 5
-    numbers = 6
-    total = one_latte * numbers
-    print(f"{numbers}lattes comes to ${total}.")
-
-def greet():
-    print("You are welcome!")
+total1 = room_area(12,10)
+print(f"The room is {total1} are feet!")
 
 
-def coffee_run():
-    coffe_pick()
-    total_cost()
-    greet()
-    greet()
+def add_tax(price):
+    tax = price * 1.08
+    return tax
 
-coffee_run()
+total2 = add_tax(50)  # Gives back 54.0 and saves it in total
+print(f"With tax, that comes to ${total2:2f}.")
+
+
+
+def full_name(first,last):
+    joined = first + last
+    return joined
+
+total3 = full_name("kasim","nihal")
+print(f"Welcome{total3}!")
+
 
